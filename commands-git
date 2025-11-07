@@ -1,0 +1,10 @@
+# Cloner un repository:
+git clone "url"
+exemple: git clone https://github.com/michaelnoiret-a11y/git-begins.git
+
+# Ajouter un commentaire:
+git commit . -m "Ajout fichier" #commentaire globale spécifique
+git commit . #ouverture éditeur texte pour entrer commentaire
+
+# Envoyer modifications locales vers dépôt en ligne: 
+ git push
