@@ -8,3 +8,17 @@ git commit . #ouverture éditeur texte pour entrer commentaire
 
 # Envoyer modifications locales vers dépôt en ligne: 
  git push
+
+# Pull=Fusion de deux commandes git fetch et git merge:
+# git fetch: récupére les modifications présentes sur le serveur distant pas encore copiés en local
+# git merge: permet de sélectionner les lignes de développement indépendantes créés avec git branch et de les intégrer à une seule branche
+git pull 'remote_name' 'branch_name'
+
+# Créer une branche et switcher de branche:
+git checkout -b nouvelle-branche
+
+# Créer une branche:
+git branch
+
+# Switcher de branche:
+git checkout
